@@ -34,7 +34,7 @@ ONT reads (SRR20123517) ──NanoPlot/NanoFilt (Q≥7, ≥1 kb)
 ```
 
 ## Repository layout
-
+Zenodo: 10.5281/zenodo.24838880
 ```
 config.sh                       ← all paths, read files and software locations (edit this)
 run_pipeline.sh                 ← submits the main pipeline as dependent SLURM jobs
