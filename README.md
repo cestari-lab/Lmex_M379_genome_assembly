@@ -67,11 +67,6 @@ All scripts read paths from `config.sh` and must be submitted **from the reposit
 (they locate the config through `$SLURM_SUBMIT_DIR`).
 
 ```bash
-git clone https://github.com/<user>/Lmex_M379_genome_assembly.git
-cd Lmex_M379_genome_assembly
-nano config.sh                       # check PROJECT and read paths
-mkdir -p logs
-
 # whole pipeline as a chain of dependent jobs
 bash run_pipeline.sh
 # …or resume from a given step (e.g. 10 = repeats only)
